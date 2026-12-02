@@ -1,4 +1,4 @@
-# SOC-Detection-Engineering-Lab
+# WazuhHomelab
 
 A multi-machine detection engineering homelab built on Oracle VirtualBox. Wazuh collects telemetry from a Linux server endpoint and a Windows 11 host (with Sysmon), and a Kali Linux VM generates controlled adversary activity against those endpoints. The lab is used to observe the path from raw log event to decoded field to matched rule to alert, and to build detection and investigation skills on top of that pipeline.
 
@@ -100,7 +100,7 @@ The lab has no standalone shell scripts. All work was done interactively in Bash
 ## Repository layout
 
 ```
-SOC-Detection-Engineering-Lab/
+WazuhHomelab/
 ├── README.md
 ├── docs/
 │   ├── architecture.md
